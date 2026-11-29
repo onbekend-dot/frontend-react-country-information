@@ -1,0 +1,30 @@
+ * {
+     box-sizing: border-box;
+
+ }
+ h1 {
+     font-family: 'Gochi Hand', cursive;
+     margin-left: 700px;
+     font-size: 3rem;
+ }
+ li {
+     display: flex;
+     align-items: center;
+     margin-left: 10px;
+
+ }
+ .content ul li {
+     display: flex;
+     flex-direction: column;
+ }
+ .content .img {
+     width: 500px;
+     height: 500px;
+ }
+ h2 {
+     font-family: 'Gochi Hand', cursive;
+     margin-left: 700px;
+ }
+.content pre {
+     margin-left: 600px;
+}
